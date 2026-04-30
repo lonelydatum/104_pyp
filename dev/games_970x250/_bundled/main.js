@@ -18,6 +18,7 @@ function commonInit() {
   tl.from(".f1_txt", { duration: 0.4, opacity: 0, y: "-=100", stagger: 0.2 });
 
   return tl;
+  //gar
 }
 
 exports.commonInit = commonInit;
