@@ -242,20 +242,31 @@ svg {
   width: 60px;
 }
 
-#svg_move,
-#svg_idle {
-  -webkit-transform: translate(-10px, 201px);
-  -ms-transform: translate(-10px, 201px);
-  transform: translate(-10px, 201px);
+.logo {
+  -webkit-transform: translate(0px, 0px);
+  -ms-transform: translate(0px, 0px);
+  transform: translate(0px, 0px);
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
   -webkit-perspective: 1000px;
   perspective: 1000px;
   position: absolute;
+  width: 82px;
+  bottom: -3px;
+  left: 0;
 }
 
-#olg_main {
-  width: 74px;
+#olg {
+  width: 110px;
+  height: 69px;
+  -webkit-transform: translate(0px, 190px);
+  -ms-transform: translate(0px, 190px);
+  transform: translate(0px, 190px);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-perspective: 1000px;
+  perspective: 1000px;
+  position: absolute;
 }
 
 .f1_device {

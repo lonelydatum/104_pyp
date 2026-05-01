@@ -11,10 +11,15 @@
   width: 60px;
 }
 
-#svg_move,
-#svg_idle {
-  @include pos(-10, 201);
+.logo {
+  @include pos(0, 0);
+  width: 82px;
+  bottom: -3px;
+  left: 0;
 }
-#olg_main {
-  width: 74px;
+
+#olg {
+  width: 110px;
+  height: 69px;
+  @include pos(0, 190);
 }
