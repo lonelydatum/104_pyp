@@ -26,6 +26,7 @@ function init() {
   tl.from(".f3_txt", { duration: 0.3, opacity: 0 });
 
   tl.add("f4", `+=${time.t2}`);
+  tl.to(".f1_txt", { duration: 0.3, opacity: 0 }, "f4");
   tl.to(".f2_device", { duration: 0.3, opacity: 0 }, "f4");
   tl.to(".f3_txt", { duration: 0.3, opacity: 0 }, "f4");
   tl.to(".f2_txt", { duration: 0.3, opacity: 0 }, "f4");

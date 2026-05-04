@@ -14,7 +14,7 @@ function init() {
   tl.to(".f2_txt", { duration: 0.3, opacity: 0 }, `+=${games.t1}`);
 
   tl.from(".f3_txt", { duration: 0.3, opacity: 0 }, "+=.2");
-  tl.to(".f3_txt", { duration: 0.3, opacity: 0 }, `+=${games.t2}`);
+  tl.to([".f3_txt", ".f1_txt"], { duration: 0.3, opacity: 0 }, `+=${games.t2}`);
 
   tl.from(".f4_txt", { duration: 0.3, opacity: 0 });
   tl.from(".f4_cta", { duration: 0.3, opacity: 0 });
